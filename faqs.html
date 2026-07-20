@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Habit Cafe</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="/Test/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/Test/favicon.svg" />
+    <link rel="shortcut icon" href="/Test/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/Test/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Old Habit" />
+    <link rel="manifest" href="/Test/site.webmanifest" />
+
+</head>
+
+<body class="page-faqs">
+    <div class="wrapper">
+        <!-- Header Navigation -->
+        <header class="navbar">
+            <a href="index.html">
+                <div class="logo"> OH!</div>
+            </a>
+            <nav class="nav-links">
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="news.html">News</a>
+                <a class="home-btn" href="index.html">Home</a>
+            </nav>
+
+        </header>
+
+        <!-- Announcements -->
+        <div class="announcements-bar">
+            Old Habit is now on <span style="color: rgb(104, 238, 104)">Grab</span>! Order online and get it delivered
+            to your doorstep.
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="main-title">Frequently Asked Questions</h1>
+            <p class="subtitle">Stay updated with the latest news and updates from Old Habit Cafe.</p>
+        </section>
+
+               <!-- Questions Section -->
+        <section class="faqs">
+            <div class="faq-card-grid">
+                <article class="faq-card"> <!-- Q1 -->
+                    <button class="faq-question" type="button">
+                        What are your operating hours?
+                    </button>
+                    <div class="faq-answer">
+                        We are open daily from 9:30 AM to 1:00 AM, except Tuesdays which opens at 5:30 PM.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q2 -->
+                    <button class="faq-question" type="button">
+                        Is there a parking area?
+                    </button>
+                    <div class="faq-answer">
+                        Yes, you may park around the area. Keep in mind to park responsibly and at your own risk.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q3 -->
+                    <button class="faq-question" type="button">
+                        Do you accept online orders?
+                    </button>
+                    <div class="faq-answer">
+                        We are now available on GrabFood for online transactions.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q4 -->
+                    <button class="faq-question" type="button">
+                        Do you allow advance order via pickup?
+                    </button>
+                    <div class="faq-answer"> 
+                        Yes, make sure to message us and settle your order.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q5 --> 
+                    <button class="faq-question" type="button">
+                        Do you accept bulk/advance orders?
+                    </button>
+                    <div class="faq-answer">
+                        Yes, kindly inform us 3-5 days in advance so we can prepare.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q6 -->
+                    <button class="faq-question" type="button">
+                        Is there al-fresco seating?
+                    </button>
+                    <div class="faq-answer">
+                        We do have a small outdoor area. You are welcome to bring your own camping chair for your own comfort.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q7 -->
+                    <button class="faq-question" type="button">
+                        Is the cafe pet friendly?
+                    </button>
+                    <div class="faq-answer">
+                        Of course! We love pets and fur babies are always welcome.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q8 -->
+                    <button class="faq-question" type="button">
+                        Do you have wifi?
+                    </button>
+                    <div class="faq-answer">
+                        Yes, you may ask our barista for the WiFi password.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q9 -->
+                    <button class="faq-question" type="button">
+                        Do you have outlets for charging?
+                    </button>
+                    <div class="faq-answer">
+                       There are outlets and sockets available. Feel free to ask our barista if you need an extension cable.
+                    </div>
+                </article>
+
+                <article class="faq-card"> <!-- Q10 -->
+                    <button class="faq-question" type="button">
+                        Can I host a small event at the cafe?
+                    </button>
+                    <div class="faq-answer">
+                        Sure! You may reach us on our FB and IG accounts and let's talk about how we can make it happen
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <script>
+            document.querySelectorAll('.faq-question').forEach(button => {
+                button.addEventListener('click', () => {
+                    const card = button.closest('.faq-card');
+                    card.classList.toggle('open');
+                });
+            });
+        </script>
+
+        
+        <!-- Footer Links & Contacts -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>ABOUT</h3>
+                    <ul>
+                        <li><a href="about.html">Our Company</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="customer-service.html">Customer Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>OTHERS</h3>
+                    <ul>
+                        <li><a href="grab-app.html">Grab App</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column contacts-column">
+                    <img src="OH-Logo.jpg" alt="">
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
